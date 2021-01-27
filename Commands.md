@@ -91,8 +91,9 @@ If you want to change the value, you can simply use this command. This only work
 Creates a user command. An event happens if the user says the exact same thing. You'll need to say [`then`](#then) to tell the program to do the next few lines only when the command is called and then say [`end`](#end).
 ```
 command
-[text]
+[text or data]
 ````
+_**Note:**_ Using this without quotes will use a data, while using with quotes will just use the text given.
 # none
 ###### Added V.0.0.4
 When the user says something that doesn't match a (command)[#command].
